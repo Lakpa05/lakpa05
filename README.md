@@ -35,7 +35,8 @@
 ## 📂 Projects
 - 📚 **Library Management System** – Book issue, return, fines & admin panel  
 - 🌐 **Personal Portfolio** – Showcasing my skills and work  
-- 🏫 **School Website Projects**  
+- 🏫 **School Website Projects**
+- 🏫 **Tour De Khijidemba 2026 Website Projects**  
 
 ---
 
